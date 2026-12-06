@@ -46,7 +46,7 @@ img {
 
 #navbar h1 {
     color: #fff;
-    font-family: 'Cormorant Garamond', serif;
+    font-family: 'DM Sans', sans-serif;
     font-size: clamp(1.3rem, 2.5vw, 1.8rem);
     font-weight: 500;
     letter-spacing: 0.08em;
@@ -460,7 +460,7 @@ img {
 
 .footer-brand {
     color: #e9c65a;
-    font-family: 'Cormorant Garamond', serif;
+    font-family: 'DM Sans', sans-serif;
     font-size: 1.2rem;
     font-weight: 700;
     text-decoration: none;
